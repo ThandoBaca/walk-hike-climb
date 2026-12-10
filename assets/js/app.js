@@ -147,14 +147,14 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'African Cradle of Human Culture Tours',
       duration: '4 Days, 3 Nights',
       image: './assets/uploads/2026/phase2/rock-art.jpg',
-      price: 'R95 500.00 per tour for 9 people',
+      price: 'Request a Quote',
       bookingTerms: [
         'Payable upon confirmation of booking',
         'Please book timeously to secure accommodation in advance',
         'Booking confirmation 48 hours in advance'
       ],
-      description: '4 days, 3 nights. One journey through landscapes and stories that stretch far beyond what you see today. From the historic town of Clanwilliam, through the Cederberg mountain range and on to the coast \u2014 discover the many layers of the West Coast, its landscapes, its people and the stories held within them.',
-      readMore: `The West Coast is layered with stories \u2014 some visible, others hidden, and some reaching back thousands, even millions, of years.\n\nAlong the way, discover ancient rock art, archaeological sites, fossil-rich landscapes, and living San heritage \u2013 the people who have shaped this remarkable part of South Africa \u2013 each offering a glimpse into the stories held within this extraordinary region.\n\nYou don't need to be a history enthusiast or an archaeology expert to enjoy it. Come with curiosity, an appreciation for beautiful places, and a willingness to experience the West Coast from a different perspective.`,
+      description: '4 days, 3 nights. One journey through landscapes and stories that stretch far beyond what you see today. From the historic town of Clanwilliam, through the Cederberg mountain range and on to the coast.',
+      readMore: ``,
       included: [
         '4-day guided journey with certified expert guides',
         'Breakfast x 3, Lunch x 4 and Dinner x 3',
@@ -169,14 +169,14 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'African Cradle of Human Culture Tours',
       duration: '2 Days, 1 Night',
       image: './assets/uploads/2026/phase2/1.jpg',
-      price: 'R57 000.00 per tour for 9 people',
+      price: 'Request a Quote',
       bookingTerms: [
         'Payable upon confirmation of booking',
         'Please book timeously to secure accommodation in advance',
         'Booking confirmation 48 hours in advance'
       ],
-      description: 'Explore the fascinating heritage, culture and coastal beauty of South Africa\u2019s West Coast. Discover ancient rock art at Diepkloof Rock Shelter, unwind in the seaside town of Yzerfontein, and experience the rich San heritage of !Khwa ttu San Heritage Centre. A 2-day journey combining history, culture, nature and coastal relaxation.',
-      readMore: `This 2-day tour takes you from Cape Town along the beautiful West Coast, combining fascinating heritage experiences with time to relax and enjoy the coast.\n\nVisit Diepkloof Rock Shelter and take a short hike to explore the area and its remarkable ancient rock art. From there, continue to Yzerfontein for an overnight stay. The afternoon is yours to enjoy the beach, explore the town or have a meal overlooking the coast.\n\nWe then take a drive down to !Khwa ttu San Heritage Centre for a guided cultural and heritage experience, learning more about the history, traditions and living heritage of the San people. Enjoy lunch at the centre before making your way back to Cape Town in the afternoon.`,
+      description: 'Visit Diepkloof Rock Shelter and take a short hike to explore the area and its remarkable ancient rock art. From there, continue to Yzerfontein for an overnight stay. The afternoon is yours to enjoy the beach, explore the town or have a meal overlooking the coast.',
+      readMore: `We then take a drive down to !Khwa ttu San Heritage Centre for a guided cultural and heritage experience. Enjoy lunch at the centre before making your way back to Cape Town in the afternoon.`,
       included: [
         '2-day guided journey',
         'Breakfast x 1, Lunch x 2 and Dinner x 1',
@@ -190,15 +190,15 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Cape Town \u2013 Stories of the City',
       category: 'Single Day Tours',
       duration: '4 Hours',
-      image: './assets/uploads/2026/phase2/2.jpg',
+      image: './assets/images/phase3/tour-blouberg-tablemountain.jpg',
       price: 'R3 000.00 per tour for 2 people',
       bookingTerms: [
         'Limited to 10 people',
         'Payable in advance',
         'Booking confirmation 48 hours in advance'
       ],
-      description: 'Follow the threads of Cape Town\u2019s story through its colourful streets, historic quarters, and places where the past meets everyday life. Discover a city shaped by struggle, resilience, and change.',
-      readMore: `Walk a little deeper into Cape Town, where the familiar can take on a different meaning. Look beyond what first catches your eye and uncover the stories, people, and influences that have shaped the city.\n\nExplore the Castle of Good Hope, South Africa\u2019s oldest surviving colonial building. As we move through time, you can learn about Cape Town\u2019s slave history by visiting the Iziko Slave Lodge. Stopping at the District Six Museum, you\u2019ll learn how Apartheid affected the communities living in Cape Town. We then make our way to the Bo-Kaap, which highlights the resilience and cultural character of neighbourhoods that have played a role in Cape Town\u2019s changing story.\n\nSpend the rest of your time exploring Cape Town by sampling traditional Cape Malay flavours and browsing local shops and markets.\n\nThe day can be moulded around what interests you most. We\u2019ll help plan the day and provide comfortable transport where needed, giving you the freedom to experience Cape Town at your own pace.`,
+      description: 'Follow the threads of Cape Town\u2019s story through its colourful streets, historic quarters, and places where the past meets everyday life.',
+      readMore: `Explore the Castle of Good Hope, South Africa\u2019s oldest surviving colonial building. As we move through time, you can learn about Cape Town\u2019s slave history by visiting the Iziko Slave Lodge. Stopping at the District Six Museum, you\u2019ll learn how Apartheid affected the communities living in Cape Town. We then make our way to the Bo-Kaap, which highlights the resilience and cultural character of neighbourhoods that have played a role in Cape Town\u2019s changing story.\n\nSpend the rest of your time exploring Cape Town by sampling traditional Cape Malay flavours and browsing local shops and markets.\n\nThe day can be moulded around what interests you most. We\u2019ll help plan the day and provide comfortable transport where needed, giving you the freedom to experience Cape Town at your own pace.`,
       combinesWith: ['Table Mountain cable way', 'Cape Peninsula'],
       toBring: [
         'Comfortable walking shoes',
@@ -224,7 +224,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'Booking confirmation 48 hours in advance'
       ],
       description: 'Take in the breathtaking views from the top of Table Mountain without the long hike. The cable car is perfect for those who prefer a more relaxed experience or have limited time, giving you a chance to enjoy the spectacular scenery and explore the summit.',
-      readMore: `Experience one of Cape Town\u2019s most iconic attractions without committing to a long hike. The Table Mountain Aerial Cableway takes you from the lower station to the summit in just a few minutes, where you can enjoy spectacular views across Cape Town and the Atlantic Ocean.\n\nAn important tip to remember is that the Cableway is weather dependent and may close during strong winds or poor conditions. Keep an eye on the weather forecast when planning your visit to avoid unfavourable conditions.`,
+      readMore: `Experience one of Cape Town\u2019s most iconic attractions without committing to a long hike. The Table Mountain Aerial Cableway takes you from the lower station to the summit in just a few minutes, where you can enjoy spectacular views across Cape Town and the Atlantic Ocean.`,
+      hikingTips: 'An important tip to remember is that the Cableway is weather dependent and may close during strong winds or poor conditions.',
       didYouKnow: 'The mountain\u2019s famous \u201cTablecloth\u201d is another part of the experience. When the south-easterly wind rolls in, a blanket of cloud can spill over the flat summit, creating the dramatic effect that gives the mountain its legendary appearance. One of Cape Town\u2019s favourite stories says the clouds are the smoke from a legendary smoking contest between the Devil and a retired sea captain named Jan van Hunks, said to have taken place on nearby Devil\u2019s Peak.',
       combinesWith: ['Cape Peninsula', 'Cape Winelands', 'Cape Town City Tour'],
       toBring: [
@@ -245,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Table Mountain / Hoerikwaggo \u2013 Mountain in the Sea',
       category: 'Single Day Tours',
       duration: '6 Hours',
-      image: './assets/uploads/2026/phase2/4.jpg',
+      image: './assets/images/phase3/tour-protea-tablemountain.jpg',
       price: 'R2 000.00 per person',
       bookingTerms: [
         'Pay to book',
@@ -253,8 +254,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'Booking confirmation 48 hours in advance',
         'No refunds'
       ],
-      description: 'Discover Table Mountain from a different perspective with a choice of scenic hiking trails, ranging from relaxed walks to challenging scrambles. Whether you want panoramic city views, rugged mountain scenery or the reward of reaching the summit on foot, there is definitely a route for all.',
-      readMore: `Table Mountain offers a variety of trails to suit different fitness levels. Each route offers a different way to experience the mountain and its spectacular surroundings.\n\nDifficulty Guide: \uD83E\uDD7EEasy | \uD83E\uDD7E\uD83E\uDD7EModerate | \uD83E\uDD7E\uD83E\uDD7E\uD83E\uDD7EDifficult`,
+      description: 'Table Mountain offers a variety of trails to suit different fitness levels. Each route offers a different way to experience the mountain and its spectacular surroundings.',
+      readMore: `Difficulty Guide: \uD83E\uDD7EEasy | \uD83E\uDD7E\uD83E\uDD7EModerate | \uD83E\uDD7E\uD83E\uDD7E\uD83E\uDD7EDifficult`,
       hikingTips: 'Mountain weather can change rapidly, so always check conditions before setting out and be prepared for changing weather. Wear suitable footwear, carry enough water and stay on marked trails. For safety, it is recommended to hike in a group rather than alone.',
       trails: [
         {
@@ -299,8 +300,9 @@ document.addEventListener('DOMContentLoaded', () => {
         'Payable in advance',
         'Booking confirmation 48 hours in advance'
       ],
-      description: 'Trace the coastline of the Cape Peninsula, where dramatic mountains meet the Atlantic and every bend reveals another unforgettable view. Wind your way through scenic coastal villages, taking in beautiful architecture, sweeping ocean vistas, and rugged landscapes along the way. Continue towards Cape Point, where historic lighthouses and king proteas crown the dramatic landscapes at the tip of the Peninsula.',
-      readMore: `As you follow the scenic False Bay coastline toward the Peninsula's southern reaches, the road becomes part of the experience. Winding past coastal villages, the journey leads to the home of the Cape\u2019s most stylish residents \u2014 the African penguin. Take time to experience 1 of 2 only mainland-bound colonies and surrounding coastline before pausing for lunch and enjoying the seaside atmosphere.\n\nFrom there, continue to the Cape Point Nature Reserve, where the landscape grows wilder and more dramatic. While exploring the reserve, keep an eye out for the unmistakable king protea, South Africa\u2019s national flower, standing proudly among the landscape.\n\nThe return journey can be just as scenic. If time and energy allow, continue along Chapman\u2019s Peak Drive to soak in the golden hour at sunset before making your way back home.\n\nEvery guest has a different idea of the perfect day, so the experience can be tailored to your pace and interests. We\u2019ll help shape the journey and provide comfortable transport, leaving you to enjoy the Peninsula.`,
+      description: 'Drive along the False Bay coastline to the home of the Cape\u2019s most stylish residents \u2014 the African penguin. Stop for lunch at a nearby restaurant and enjoy the seaside.',
+      readMore: `From there, continue to the Cape Point Nature Reserve and keep an eye out for the unmistakable king protea, South Africa\u2019s national flower.\n\nThe return journey can be just as scenic. If time and energy allow, continue along Chapman\u2019s Peak Drive to soak in the golden hour at sunset before making your way back home.\n\nEvery guest has a different idea of the perfect day, so the experience can be tailored to your pace and interests.`,
+      didYouKnow: 'The Cape Peninsula penguin colony is 1 of only 2 mainland based South African colonies.',
       combinesWith: ['Cape Town City Tour', 'Table Mountain Cable Way'],
       toBring: [
         'Comfortable walking shoes',
@@ -320,15 +322,15 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Cape Winelands',
       category: 'Single Day Tours',
       duration: '6 to 8 Hours',
-      image: './assets/uploads/2020/10/boland-trail-1.jpg',
+      image: './assets/images/phase3/tour-winelands-grapes.jpg',
       price: 'R12 000.00 per tour for 2 people',
       bookingTerms: [
         'Limited to 10 people',
         'Payable in advance',
         'Booking confirmation 48 hours in advance'
       ],
-      description: 'Sip, swirl, and journey into the deep history of the Cape\u2019s most celebrated wine valleys. Explore the mountain-framed landscapes of Franschhoek and Stellenbosch, with visits to renowned wine estates, cellar experiences, and tastings along the way.',
-      readMore: `A day in the Cape Winelands can be as much about what catches your eye as what fills your glass. Franschhoek and Stellenbosch offer an ideal introduction to the Winelands.\n\nFranschhoek offers a rich variety of wines. These vineyards produce award-winning MCC wines that pair well with the region's olives for a memorable tasting experience. And if you are looking for souvenirs from this beautiful town, you could find yourself strolling through the Franschoek Village Market, which showcases art, books, local talent, food items and clothes. (Open every Saturday 10am and ends at 3 PM).\n\nBut why stop there? Continue your journey towards Stellenbosch, via the Helshoogte Pass, providing picturesque mountain views. Stellenbosch is the second oldest town in South Africa and South Africa\u2019s premier wine capital. Connoisseurs have a variety of options for world-class wines to indulge in while having lunch at local wine estates or visiting the central area with its iconic Cape Dutch-style architecture.\n\nThere is no single way to experience the Winelands. Tell us what catches your interest, and we'll help create a day around it.`,
+      description: 'Franschhoek produces award-winning MCC wines that pair well with the region\'s olives. For souvenirs stroll through Franschoek Village Market, open every Saturday 10am and ends at 3 PM.',
+      readMore: `But why stop there? Continue via the Helshoogte Pass to Stellenbosch, the second oldest town in South Africa and our premier wine capital, have lunch at local wine estates or visit the central area with its iconic Cape Dutch-style architecture.\n\nThere is no single way to experience the Winelands. Tell us what catches your interest, and we'll help create a day around it.`,
       didYouKnow: 'The Cape Winelands extend well beyond Stellenbosch and Franschhoek. Different valleys and wine-producing areas spread across the Cape, each with their own landscapes, estates, character, and reasons to visit. Depending on your interests, your journey can venture further \u2014 perhaps towards the quieter countryside, distinctive wine regions, historic farms, or coastal vineyards.',
       combinesWith: ['Table Mountain cable way', 'Cape Town City Tour'],
       toBring: [
@@ -350,7 +352,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Walk of Reflection',
       category: 'Walk of Reflection',
       duration: '2 Days (May to November only)',
-      image: './assets/uploads/2026/phase2/6.png',
+      image: './assets/images/phase3/tour-reflection-strelitzia.jpg',
       price: 'R2 800.00 per person',
       bookingTerms: [
         'Available from May to November only',
@@ -360,7 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'Booking confirmation a month in advance',
         'No refunds - the pilgrim may find a replacement'
       ],
-      description: '2-day camino-inspired Walk of Reflection is a chaperoned, slow-paced walk designed to encourage participants to reconnect with themselves and explore their spiritual journey while immersed in nature. If you are looking to step away from the demands of everyday life for the opportunity for quiet contemplation, mindfulness, and personal growth, then this is for you.',
+      description: '2-day camino-inspired Walk of Reflection is a chaperoned, slow-paced walk designed to encourage participants to reconnect with themselves and explore their spiritual journey while immersed in nature.',
       readMore: `Route:\n\u2022 Day 1: 16.85km (approx 5 hours). Start in Bergvliet, Cape Town, with reflection points along the way, and end in Fish Hoek (accommodation for the night dependent on group size)\n\u2022 Day 2: 13km (approx 6 hours). Start in Fish Hoek, visiting local points of reflection, walk up to Elsies Peak, down to Glencairn and back via Beach Road to your accommodation in Fish Hoek.\n\nWhat to know:\n\u2022 You carry a day pack and your bigger bag will be transported to accommodation in Fish Hoek\n\u2022 You walk at your own pace but keeping your chaperone in sight`,
       toBring: [
         'Overnight bag with your 2 days of clothing, toiletries, towels, dishcloth and food (or purchase along the way)',
@@ -553,6 +555,38 @@ document.addEventListener('DOMContentLoaded', () => {
   const quoteBookingForm = document.getElementById('quoteBookingForm');
   const quoteFeedback = document.getElementById('quoteFeedback');
 
+  // Smart Group Size visibility: only show Estimated Group Size for multi-day / group tours
+  function isGroupSizeTour(tourValue) {
+    const val = (tourValue || '').toLowerCase();
+    return val.includes('west coast') || val.includes('walk of reflection') || val.includes('custom');
+  }
+
+  function updateGroupSizeVisibility(selectEl, inputEl) {
+    if (!selectEl || !inputEl) return;
+    const groupWrap = inputEl.closest('.form-group');
+    if (!groupWrap) return;
+    const show = isGroupSizeTour(selectEl.value);
+    groupWrap.style.display = show ? '' : 'none';
+    if (!show) inputEl.value = '';
+  }
+
+  function initSmartGroupSize(selectId, inputId) {
+    const sel = document.getElementById(selectId);
+    const inp = document.getElementById(inputId);
+    if (!sel || !inp) return;
+    updateGroupSizeVisibility(sel, inp);
+    sel.addEventListener('change', () => updateGroupSizeVisibility(sel, inp));
+    const form = sel.closest('form');
+    if (form) {
+      form.addEventListener('reset', () => {
+        setTimeout(() => updateGroupSizeVisibility(sel, inp), 0);
+      });
+    }
+  }
+
+  initSmartGroupSize('bPackageInterest', 'bGroupSize');
+  initSmartGroupSize('cPackage', 'cGroupSize');
+
   function openQuoteModal(preferredTour = '') {
     if (quoteModal) {
       quoteModal.classList.add('open');
@@ -565,6 +599,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       }
+      updateGroupSizeVisibility(bPackageSelect, document.getElementById('bGroupSize'));
       const firstInput = quoteModal.querySelector('input');
       if (firstInput) firstInput.focus();
     }
@@ -663,17 +698,18 @@ document.addEventListener('DOMContentLoaded', () => {
   if (quoteBookingForm) {
     quoteBookingForm.addEventListener('submit', (e) => {
       e.preventDefault();
+      const fullNameEl = document.getElementById('bFullName');
       const fName = document.getElementById('bFirstName')?.value?.trim() || '';
       const lName = document.getElementById('bLastName')?.value?.trim() || '';
       const payload = {
-        name: `${fName} ${lName}`.trim(),
+        name: fullNameEl ? fullNameEl.value.trim() : `${fName} ${lName}`.trim(),
         email: document.getElementById('bEmail')?.value?.trim() || '',
         phone: document.getElementById('bPhone')?.value?.trim() || '',
         country: document.getElementById('bCountry')?.value || '',
         package: document.getElementById('bPackageInterest')?.value || '',
-        groupSize: parseInt(document.getElementById('bGroupSize')?.value || '1', 10),
-        date: document.getElementById('bDate')?.value || '',
-        message: document.getElementById('bNotes')?.value?.trim() || '',
+        groupSize: document.getElementById('bGroupSize')?.value?.trim() || '1',
+        date: document.getElementById('bTravelDate')?.value || document.getElementById('bDate')?.value || '',
+        message: document.getElementById('bMessage')?.value?.trim() || document.getElementById('bNotes')?.value?.trim() || '',
         _hp_company: quoteBookingForm.querySelector('[name="_hp_company"]')?.value || ''
       };
       submitInquiry(payload, quoteFeedback, quoteBookingForm, quoteModal);
