@@ -293,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'The Cape Peninsula',
       category: 'Single Day Tours',
       duration: '6 Hours',
-      image: './assets/uploads/2026/phase2/5.png',
+      image: './assets/uploads/2026/phase2/5.jpg',
       price: 'R8 000.00 per tour for 2 people',
       bookingTerms: [
         'Limited to 10 people',

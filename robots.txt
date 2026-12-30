@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /logs/
+Disallow: /test_emails/
+Disallow: /docs/
+
+Sitemap: https://www.walkhikeclimb.co.za/sitemap.xml

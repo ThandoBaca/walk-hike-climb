@@ -535,6 +535,7 @@ header.scrolled {
 .hero-dot {
   width: 12px;
   height: 12px;
+  padding: 0;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.5);
   border: 2px solid #ffffff;
@@ -1171,6 +1172,7 @@ footer {
   color: #ffffff;
 }
 
+.footer-col h3,
 .footer-col h4 {
   color: #ffffff;
   font-size: 1.05rem;
@@ -2296,6 +2298,7 @@ footer {
   margin-bottom: 10px;
 }
 
+.wisdom-point h3,
 .wisdom-point h4 {
   color: #ffffff;
   font-size: 1.1rem;
@@ -2364,6 +2367,7 @@ footer {
   border: 1px solid var(--border-color);
 }
 
+.contact-card-details h3,
 .contact-card-details h4 {
   font-size: 1.15rem;
   color: var(--primary-burgundy);
@@ -2558,6 +2562,7 @@ footer {
   transform: translateY(-2px);
 }
 
+.faq-card h3,
 .faq-card h4 {
   font-size: 1.1rem;
   color: var(--primary-burgundy);
@@ -2567,6 +2572,7 @@ footer {
   gap: 10px;
 }
 
+.faq-card h3 i,
 .faq-card h4 i {
   color: var(--primary-green);
   font-size: 1rem;

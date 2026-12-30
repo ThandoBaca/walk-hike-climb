@@ -105,9 +105,10 @@ const server = http.createServer((req, res) => {
   let reqPath = decodeURI(req.url.split('?')[0]);
   if (reqPath === '/' || reqPath === '') reqPath = '/index.html';
 
-  const filePath = path.join(ROOT, reqPath);
-  // Directory traversal defense
-  if (!filePath.startsWith(ROOT)) {
+  const filePath = path.resolve(ROOT, '.' + reqPath);
+  // Directory traversal & sensitive path defense
+  const relFromRoot = path.relative(ROOT, filePath);
+  if (relFromRoot.startsWith('..') || path.isAbsolute(relFromRoot) || /^(logs|test_emails|\.git|\.agents)([\\/]|$)/i.test(relFromRoot)) {
     res.writeHead(403);
     res.end('Forbidden');
     return;
